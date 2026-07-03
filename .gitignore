@@ -1,0 +1,10 @@
+# job-scout runtime output (personal — never commit)
+job-hunt/
+*.csv
+profile.json
+scored_jobs.json
+seen.json
+raw_jobs.json
+__pycache__/
+*.pyc
+.DS_Store
