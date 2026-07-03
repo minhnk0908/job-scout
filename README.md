@@ -4,6 +4,11 @@ A personal job-search assistant for Claude Code. Point it at your CV; it crawls 
 opening against your profile on 6 dimensions, and writes a tailored "why you" pitch per job. It **surfaces +
 scores + pitches** — you review and apply yourself. No auto-generated CVs, no auto-apply.
 
+![job-scout dashboard](assets/dashboard-demo.png)
+
+> The dashboard above uses sample data. Each card shows the fit score, a "why you" pitch mapped to your CV,
+> red flags, and an Apply link. Jobs marked `[Card-level]` were scored from the listing only — read the full JD first.
+
 ## What you get
 - A ranked **HTML dashboard** (score bar, per-job pitch, red flags, Apply button, source/fit filters) + a **CSV**.
 - Re-runnable weekly — already-seen jobs are deduped so only new ones surface.
